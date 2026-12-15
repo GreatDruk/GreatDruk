@@ -1,9 +1,14 @@
-<picture>
-  <source media="(max-width: 560px) and (prefers-color-scheme: dark), (min-width: 768px) and (max-width: 910px) and (prefers-color-scheme: dark)" srcset="./assets/header-mobile-dark.svg">
-  <source media="(max-width: 560px), (min-width: 768px) and (max-width: 910px)" srcset="./assets/header-mobile-light.svg">
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/header-dark.svg">
-  <img src="./assets/header-light.svg" width="100%" alt="Hey, I'm Seva. ML Engineer studying Mathematical Foundations of AI at Innopolis University.">
-</picture>
+<!-- GitHub rewrites media queries containing prefers-color-scheme when a theme is selected manually. -->
+<p>
+  <a href="./assets/header-light.svg#gh-light-mode-only"><picture>
+    <source media="(max-width: 560px), (min-width: 768px) and (max-width: 910px)" srcset="./assets/header-mobile-light.svg">
+    <img src="./assets/header-light.svg" width="100%" alt="Hey, I'm Seva. ML Engineer studying Mathematical Foundations of AI at Innopolis University.">
+  </picture></a>
+  <a href="./assets/header-dark.svg#gh-dark-mode-only"><picture>
+    <source media="(max-width: 560px), (min-width: 768px) and (max-width: 910px)" srcset="./assets/header-mobile-dark.svg">
+    <img src="./assets/header-dark.svg" width="100%" alt="Hey, I'm Seva. ML Engineer studying Mathematical Foundations of AI at Innopolis University.">
+  </picture></a>
+</p>
 
 ## About
 
